@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>Confidentialité · Sonaptic</title>
+<meta name="description" content="Politique de confidentialité de Sonaptic : tout reste sur l&#x27;iPhone.">
+<meta name="theme-color" content="#FFC857">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="stylesheet" href="../fonts/polices.css">
+<style>
+:root {
+  --lampe: #FFC857; --braise: #FF7A45; --nuit: #17161F; --jour: #F4F3F6; --brume: #A9A6B8; --encre2: #3B3947; --trait: #E3E1E9;
+  --f-titre: 'Barlow Semi Condensed', 'Arial Narrow', system-ui, sans-serif;
+  --f-texte: 'Atkinson Hyperlegible Next', system-ui, -apple-system, sans-serif;
+  --f-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--jour); color: var(--nuit); font: 18px/1.6 var(--f-texte); }
+.wrap { max-width: 860px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { text-decoration-color: var(--braise); }
+a:focus-visible { outline: 3px solid var(--nuit); outline-offset: 3px; border-radius: 6px; }
+.evitement { position: absolute; z-index: 10; left: 16px; top: 12px; padding: 10px 16px; border-radius: 12px; background: var(--nuit); color: var(--jour); font-weight: 700; transform: translateY(-200%); }
+.evitement:focus { transform: none; }
+.barre { background: var(--lampe); padding-top: env(safe-area-inset-top, 0px); }
+.barre .wrap { max-width: 1240px; min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+.brand svg.mot { width: 112px; height: 28px; }
+.retour { flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 22px; background: var(--nuit); color: var(--jour); font-weight: 800; font-size: 15px; text-decoration: none; }
+.retour:focus-visible { outline-color: var(--nuit); }
+.doc { padding-block: 36px 72px; }
+.fil { font-size: 14px; color: var(--encre2); margin: 0 0 14px; }
+h1 { font: 700 clamp(40px, 7vw, 64px)/0.95 var(--f-titre); margin: 0 0 14px; text-wrap: balance; }
+.maj { color: var(--encre2); font-size: 15px; margin: 0 0 28px; }
+h2 { font: 700 clamp(26px, 3.4vw, 34px)/1.1 var(--f-titre); margin: 48px 0 14px; scroll-margin-top: 16px; text-wrap: balance; }
+h2::before { content: ""; display: block; width: 44px; height: 6px; border-radius: 3px; background: var(--lampe); margin-bottom: 12px; }
+h3 { font: 700 23px/1.2 var(--f-titre); margin: 30px 0 10px; }
+p { margin: 0 0 14px; }
+ul, ol { margin: 0 0 16px; padding-left: 26px; }
+li { margin-bottom: 8px; }
+li > ul { margin-top: 8px; }
+li > p { margin: 10px 0 0; }
+strong { font-weight: 800; }
+code { font: .88em var(--f-mono); background: #fff; padding: 1px 6px; border-radius: 6px; box-shadow: inset 0 0 0 1px var(--trait); }
+.encadre { background: #fff; border-left: 6px solid var(--lampe); border-radius: 0 18px 18px 0; padding: 18px 22px 6px; margin: 20px 0 24px; }
+.encadre .titre { font-weight: 800; }
+.sommaire { background: #fff; border-radius: 18px; padding: 18px 22px 10px; margin: 0 0 8px; box-shadow: inset 0 0 0 2px var(--trait); }
+.sommaire p { font: 800 13px/1 var(--f-texte); letter-spacing: .08em; text-transform: uppercase; margin: 0 0 12px; }
+.sommaire ol { margin: 0; columns: 2 280px; column-gap: 32px; }
+.sommaire li { break-inside: avoid; font-size: 16px; }
+pre.licence { white-space: pre-wrap; overflow-wrap: anywhere; font: 13px/1.5 var(--f-mono); background: #fff; padding: 16px 18px; border-radius: 14px; box-shadow: inset 0 0 0 2px var(--trait); margin: 0 0 20px; }
+hr { border: 0; border-top: 2px solid var(--trait); margin: 40px 0; }
+.pied { background: var(--nuit); color: var(--jour); padding-bottom: env(safe-area-inset-bottom, 0px); }
+.pied .wrap { max-width: 1240px; padding-block: 36px; display: grid; gap: 14px; font-size: 15px; }
+.pied nav { display: flex; flex-wrap: wrap; gap: 0 4px; margin-left: -8px; }
+.pied nav a { padding: 8px; min-height: 44px; display: inline-flex; align-items: center; }
+.pied nav a[aria-current="page"] { color: var(--lampe); }
+.pied a:focus-visible { outline-color: var(--lampe); }
+.pied p { margin: 0; color: var(--brume); font-size: 14px; }
+.pied p a { color: var(--jour); }
+.introuvable { padding-block: 80px 120px; }
+.introuvable .bouton { display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 26px; background: var(--nuit); color: var(--jour); font-weight: 800; text-decoration: none; margin-top: 12px; }
+@media print {
+  .barre, .pied, .evitement, .sommaire { display: none; }
+  body { background: #fff; font-size: 11pt; }
+  a { text-decoration: none; }
+}
+</style>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <div class="wrap">
+    <a class="brand" href="../" aria-label="Sonaptic, accueil"><svg width="36" height="36" viewBox="0 0 100 100" aria-hidden="true"><path d="M41.2 78.84 A34 34 0 1 0 22.15 65.5 Q19 79 15 85.6 Q13 89.2 17.2 88.6 Q28 87 41.2 78.84 Z" fill="#17161F"/><circle cx="28" cy="38" r="4.5" fill="#FFC857"/><path d="M42 38 H71 M28 55 H48 M61 55 H71" stroke="#FFC857" stroke-width="9" stroke-linecap="round" fill="none"/></svg><svg class="mot" viewBox="0 12 320 80" aria-hidden="true"><g fill="none" stroke="#17161F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M25.66 36.86 A10 8 0 1 0 18 50 A10 8 0 1 1 10.34 63.14"/><circle cx="61" cy="50" r="16"/><path d="M94 66 V34 M94 46 A12 12 0 0 1 118 46 V66"/><circle cx="151" cy="50" r="16"/><path d="M167 34 V66"/><circle cx="200" cy="50" r="16"/><path d="M184 34 V84"/><path d="M239 22 V58 A8 8 0 0 0 247 66 H251 M231 36 H251"/><path d="M268 34 V66"/><path d="M312.31 38.69 A16 16 0 1 0 312.31 61.31"/></g><circle cx="268" cy="21" r="5.5" fill="#FF7A45"/></svg></a>
+    <a class="retour" href="../">Retour à l'accueil</a>
+  </div>
+</header>
+<main id="contenu" class="wrap doc">
+<p class="fil"><a href="../">Accueil</a> › Confidentialité</p>
+<h1>Politique de confidentialité</h1>
+<p class="maj"><em>Dernière mise à jour : 28 novembre 2026 (le site sonaptic.fr, « Ce que je regarde »).</em></p>
+<nav class="sommaire" aria-label="Sommaire"><p>Sommaire</p><ol><li><a href="#en-resume">En résumé</a></li><li><a href="#qui-est-responsable">Qui est responsable</a></li><li><a href="#ce-qui-reste-sur-votre-iphone">Ce qui reste sur votre iPhone</a></li><li><a href="#le-micro-autour-de-moi">Le micro (« Autour de moi »)</a></li><li><a href="#ce-que-je-regarde-le-son-des-autres-apps">« Ce que je regarde » (le son des autres apps)</a></li><li><a href="#les-personnes-autour-de-vous">Les personnes autour de vous</a></li><li><a href="#les-autorisations-de-l-iphone">Les autorisations de l'iPhone</a></li><li><a href="#reconnaissance-vocale-et-intelligence-artificielle">Reconnaissance vocale et intelligence artificielle</a></li><li><a href="#ce-qui-passe-par-internet">Ce qui passe par internet</a></li><li><a href="#achats">Achats</a></li><li><a href="#la-beta-testflight">La bêta TestFlight</a></li><li><a href="#les-statistiques-de-l-app-store">Les statistiques de l'App Store</a></li><li><a href="#vous-nous-ecrivez">Vous nous écrivez</a></li><li><a href="#le-site-sonaptic-fr">Le site sonaptic.fr</a></li><li><a href="#enfants">Enfants</a></li><li><a href="#securite">Sécurité</a></li><li><a href="#vos-droits">Vos droits</a></li><li><a href="#modifications">Modifications</a></li><li><a href="#textes-de-reference">Textes de référence</a></li></ol></nav>
+<h2 id="en-resume">En résumé</h2>
+<p>Sonaptic ne collecte <strong>aucune donnée personnelle</strong> sur ses serveurs : il n'en a pas. Vos vidéos, vos messages vocaux, le son du micro, vos sous-titres et vos réglages sont traités <strong>uniquement sur votre iPhone</strong> et n'en sortent pas. Pas de compte, pas de publicité, pas de mesure d'audience, pas de suivi, pas de revente. Rien n'est à fournir pour utiliser l'app.</p>
+<p>Ce texte explique précisément ce qui se passe sur votre iPhone, ce qui passe par internet (et vers qui), et vos droits.</p>
+<h2 id="qui-est-responsable">Qui est responsable</h2>
+<p>Sonaptic est édité par Robin COURTE, entrepreneur individuel (EI, micro-entreprise), communiqué sur demande à <a href="mailto:contact@sonaptic.fr">contact@sonaptic.fr</a> (bêta). SIREN : 133 155 200.</p>
+<p>Pour toute question sur vos données ou pour exercer vos droits : <a href="mailto:contact+legal@sonaptic.fr">contact+legal@sonaptic.fr</a>. Pas besoin de délégué à la protection des données : Sonaptic ne traite pas de données à grande échelle et n'en conserve aucune sur ses serveurs.</p>
+<h2 id="ce-qui-reste-sur-votre-iphone">Ce qui reste sur votre iPhone</h2>
+<p>Ces données sont créées et gardées sur votre iPhone, dans l'espace réservé à Sonaptic. L'éditeur n'y a <strong>aucun accès</strong>.</p>
+<ul><li><strong>Vos souvenirs</strong> : les fichiers que vous importez ou enregistrez (vidéos, vocaux, cours, podcasts) et le résultat de leur analyse (vibrations, sons reconnus, sous-titres, traductions, résumés).</li><li><strong>Vos réglages</strong> : prénom (pour l'alerte quand on vous appelle), vocabulaire, profils de vibrations, style des sous-titres, coups de cœur et playlists.</li><li><strong>Les conversations que vous choisissez de garder</strong> : à la fin d'une conversation, si vous touchez « Garder », son <strong>texte</strong> (qui a dit quoi, et quand), vos repères et son résumé vont dans Souvenirs. Le son, lui, n'est jamais enregistré. Sans votre geste, rien n'est gardé.</li><li><strong>Vos sons appris</strong> : quand vous apprenez un son (votre sonnette…), les quelques secondes captées restent en mémoire, sans jamais être écrites sur l'iPhone, le temps de calculer une empreinte (des nombres), puis sont oubliées. Seule l'empreinte reste, et s'efface dans Réglages › Alertes.</li><li><strong>Les voix que vous choisissez de retenir</strong> : quand vous nommez une voix et activez « Reconnaître cette voix », Sonaptic garde une empreinte de quelques nombres (timbre, hauteur), <strong>jamais un enregistrement</strong>. Cette fonction est désactivée par défaut, ne s'active que sur votre demande, et chaque voix s'efface dans Réglages › Conversation. Une empreinte qui permet de reconnaître une personne est une donnée biométrique : elle ne sert que sur votre iPhone, pour votre usage personnel. <strong>Avant de retenir la voix de quelqu'un, demandez-lui son accord</strong> : Sonaptic vous le rappelle au moment de l'activer.</li><li><strong>Des compteurs</strong> : nombre d'écoutes du mois, résumés du jour, temps de radio du jour (pour les limites gratuites).</li></ul>
+<p><strong>Combien de temps</strong> : tant que vous le décidez. Vous choisissez la durée de conservation des souvenirs dans Réglages › Souvenirs (les favoris ne sont jamais supprimés). Supprimer un souvenir, une voix connue ou l'app efface ces données. Elles peuvent être incluses dans la sauvegarde iCloud ou sur ordinateur de votre iPhone, selon vos réglages Apple.</p>
+<h2 id="le-micro-autour-de-moi">Le micro (« Autour de moi »)</h2>
+<p>Quand vous lancez une écoute, le son du micro est analysé en direct pour produire vibrations, sous-titres et alertes, puis <strong>oublié aussitôt</strong> : rien n'est enregistré ni envoyé. Le point orange d'iOS indique quand le micro est actif. L'écoute peut continuer écran verrouillé, jusqu'à ce que vous l'arrêtiez.</p>
+<p>Seule exception, à votre initiative : <strong>« Enregistrer »</strong> dans Souvenirs crée un fichier audio, gardé sur votre iPhone.</p>
+<h2 id="ce-que-je-regarde-le-son-des-autres-apps">« Ce que je regarde » (le son des autres apps)</h2>
+<p>Si vous lancez « Ce que je regarde », iOS vous demande ce que Sonaptic peut capturer : vous choisissez l'écran entier, et un point rouge s'affiche en haut de l'écran tant que la capture dure. Sonaptic n'utilise que <strong>le son</strong> de ce qui joue sur l'iPhone (une vidéo, un réseau social, une page web) : il est sous-titré et transformé en vibrations en direct, puis <strong>oublié aussitôt</strong>. Rien n'est enregistré ni envoyé.</p>
+<ul><li><strong>L'image de l'écran</strong> n'est jamais lue : Sonaptic demande à iOS la plus petite image possible (2 points sur 2) et l'ignore.</li><li><strong>Le micro</strong> n'est pas utilisé dans ce mode, et le son de Sonaptic lui-même est exclu.</li><li><strong>Ce qui s'affiche</strong> (vos messages, vos codes, vos photos) n'est donc jamais vu par Sonaptic.</li><li><strong>Les sous-titres</strong> restent dans l'écran d'écoute le temps de la capture ; ils ne sont pas gardés dans Souvenirs.</li><li>Vous arrêtez la capture à tout moment : bouton « Arrêter » dans Sonaptic, ou point rouge d'iOS.</li></ul>
+<h2 id="les-personnes-autour-de-vous">Les personnes autour de vous</h2>
+<p>Pendant une conversation, Sonaptic affiche les paroles des personnes présentes. Rien n'est enregistré ni envoyé, mais <strong>prévenez-les</strong> que vous utilisez Sonaptic. Pour un enregistrement (« Enregistrer ») ou pour retenir leur voix (« Reconnaître cette voix »), <strong>demandez leur accord</strong> : enregistrer les paroles d'une personne dans un cadre privé sans son consentement est interdit par la loi (article 226-1 du Code pénal).</p>
+<h2 id="les-autorisations-de-l-iphone">Les autorisations de l'iPhone</h2>
+<p>Chaque autorisation est demandée au moment où elle sert, et peut être retirée dans les Réglages de l'iPhone. Refuser n'empêche pas d'utiliser le reste de l'app.</p>
+<ul><li><strong>Micro</strong> : écouter autour de vous, enregistrer un souvenir.</li><li><strong>Notifications</strong> : vous prévenir d'un son important ou de votre prénom quand l'iPhone est verrouillé. Ces notifications sont créées sur l'iPhone ; aucun serveur ne vous en envoie.</li><li><strong>Mouvements</strong> : l'orientation de l'iPhone (gyroscope) place chaque voix autour de vous sur la carte. Ces mesures ne servent qu'à cela et ne sont pas gardées.</li><li><strong>Photos et fichiers</strong> : seuls les éléments que vous choisissez vous-même sont transmis à Sonaptic.</li><li><strong>Face ID</strong> : seulement si vous activez « Protéger mes souvenirs ». iOS dit à Sonaptic si c'est bien vous ; Sonaptic ne voit jamais votre visage, votre empreinte ni votre code.</li><li><strong>Maison (HomeKit)</strong> : seulement si vous activez « Lumières qui clignotent » (Sonaptic+). Sonaptic lit la liste de vos lampes pour que vous choisissiez lesquelles clignotent, et les allume ou les éteint à une alerte. Rien d'autre n'est lu, rien n'est envoyé.</li></ul>
+<h2 id="reconnaissance-vocale-et-intelligence-artificielle">Reconnaissance vocale et intelligence artificielle</h2>
+<p>La reconnaissance de la parole, la distinction des voix, le nettoyage des sous-titres, la traduction et les résumés sont calculés <strong>sur l'iPhone</strong> :</p>
+<ul><li>avec les fonctions intégrées d'Apple (reconnaissance vocale, traduction, Apple Intelligence quand elle est disponible) ;</li><li>avec des modèles ouverts que vous pouvez installer dans Réglages › Conversation › Sous-titres plus précis.</li></ul>
+<p>iOS ou Sonaptic peuvent télécharger une fois les modèles d'une langue. <strong>Aucun de vos contenus n'est envoyé</strong> pour cela.</p>
+<h2 id="ce-qui-passe-par-internet">Ce qui passe par internet</h2>
+<p>Seulement pour trouver et écouter de la musique, lire les liens que vous partagez et télécharger des modèles. Ces requêtes ne contiennent <strong>aucun identifiant vous concernant</strong>. Comme tout site, le service contacté voit l'adresse IP de la connexion et des informations techniques (modèle, version d'iOS), selon sa propre politique de confidentialité. Vos termes de recherche sont envoyés au service interrogé, sans rien d'autre.</p>
+<ul><li><strong>Radios</strong> : l'annuaire libre Radio Browser, puis le flux de la station choisie.</li><li><strong>Morceaux d'artistes indépendants</strong> : Audius (États-Unis).</li><li><strong>Catalogue d'Apple</strong> (classements, recherche, extraits, pochettes, épisodes de podcasts) : Apple.</li><li><strong>Lien Deezer</strong> : l'API publique de Deezer, pour lire le titre du morceau.</li><li><strong>Lien de podcast ou de fichier</strong> : le serveur qui héberge le fichier, pour le télécharger.</li><li><strong>YouTube</strong> : la vidéo est lue dans le lecteur officiel de YouTube, fourni par Google (États-Unis), qui peut déposer ses propres traceurs. Ce lecteur ne se charge que lorsque vous ouvrez vous-même une vidéo YouTube, et ne garde rien d'une vidéo à l'autre (ni cookies, ni historique). Voir la <a href="https://policies.google.com/privacy" rel="noopener">politique de confidentialité de Google</a>.</li><li><strong>Modèles de reconnaissance</strong> : Hugging Face (États-Unis), seulement si vous les installez.</li></ul>
+<p>Certains de ces services sont situés hors de l'Union européenne. L'éditeur ne leur transmet aucune donnée vous concernant ; seule votre connexion les contacte, quand vous utilisez la fonction.</p>
+<h2 id="achats">Achats</h2>
+<p>Les achats Sonaptic+ (abonnements, achat à vie, codes) sont gérés entièrement par Apple, selon la <a href="https://www.apple.com/fr/legal/privacy/" rel="noopener">politique de confidentialité d'Apple</a>. Sonaptic ne reçoit ni votre identité, ni vos coordonnées, ni vos informations de paiement : seulement la confirmation, signée par Apple, que l'achat est actif.</p>
+<h2 id="la-beta-testflight">La bêta TestFlight</h2>
+<p>Si vous testez une version bêta de Sonaptic avec l'app TestFlight d'Apple, Apple transmet à l'éditeur :</p>
+<ul><li>les rapports de plantage et des données d'utilisation de la bêta (appareil, version, nombre de sessions) ;</li><li>les commentaires et captures d'écran que vous envoyez vous-même depuis TestFlight ;</li><li>votre nom et votre adresse e-mail, <strong>seulement</strong> si vous avez été invité par e-mail, pas si vous êtes entré par le lien public.</li></ul>
+<p>Un <strong>code testeur</strong> (Sonaptic+ offert pendant la bêta) se vérifie sur votre iPhone : rien n'est envoyé.</p>
+<ul><li><strong>Pourquoi</strong> : corriger les problèmes et améliorer l'app (notre intérêt légitime).</li><li><strong>Combien de temps</strong> : le temps de la bêta, et au plus un an, puis ces données sont supprimées d'App Store Connect.</li><li><strong>Chez qui</strong> : Apple, selon sa page <a href="https://www.apple.com/legal/privacy/data/fr/test-flight/" rel="noopener">TestFlight et confidentialité</a>.</li></ul>
+<h2 id="les-statistiques-de-l-app-store">Les statistiques de l'App Store</h2>
+<p>Si vous avez accepté, dans les réglages de votre iPhone, de partager des données d'analyse avec les développeurs d'apps, Apple transmet à l'éditeur les rapports de plantage et des statistiques anonymes (installations, sessions). L'éditeur ne peut pas vous identifier. Pour l'arrêter : Réglages de l'iPhone › Confidentialité et sécurité › Analyse et améliorations.</p>
+<h2 id="vous-nous-ecrivez">Vous nous écrivez</h2>
+<p>Si vous écrivez à Sonaptic (e-mail, Discord, Instagram), nous recevons ce que vous envoyez : votre adresse ou pseudo, votre message, et le rapport technique si vous choisissez de le joindre. Ce rapport contient le modèle d'iPhone, les versions d'iOS et de Sonaptic, et un court journal technique des vibrations (heures de démarrage et d'arrêt) ; aucun de vos contenus.</p>
+<ul><li><strong>Pourquoi</strong> : vous répondre et corriger les problèmes (notre intérêt légitime à assurer le support).</li><li><strong>Ce que vous nous confiez</strong> : si vous nous parlez de votre audition ou de votre santé, ces informations servent uniquement à vous répondre. N'envoyez que ce qui est utile.</li><li><strong>Combien de temps</strong> : au plus 3 ans après le dernier échange, puis ces messages sont supprimés.</li><li><strong>Chez qui</strong> : les e-mails sont hébergés par Infomaniak, en Suisse, un pays reconnu par l'Union européenne comme protégeant les données (décision d'adéquation). Discord et Instagram sont des services américains, qui appliquent leurs propres conditions.</li></ul>
+<h2 id="le-site-sonaptic-fr">Le site sonaptic.fr</h2>
+<p>Le site sonaptic.fr présente l'app. Il n'a ni compte, ni formulaire, ni cookie, ni mesure d'audience, ni publicité, et ne charge rien depuis un autre site : ses polices et ses images sont servies par le site lui-même.</p>
+<ul><li><strong>Hébergement</strong> : GitHub Pages, un service de GitHub, Inc. (États-Unis). Comme tout hébergeur, GitHub reçoit l'adresse IP et les informations techniques de chaque visite (navigateur, page demandée), et les garde dans ses journaux pour la sécurité du service, selon la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">déclaration de confidentialité de GitHub</a>. L'éditeur n'a pas accès à ces journaux.</li><li><strong>Pourquoi</strong> : afficher le site et le protéger des attaques (intérêt légitime).</li><li><strong>Hors de l'Union européenne</strong> : GitHub déclare encadrer ces transferts par le cadre de protection des données UE–États-Unis et par les clauses contractuelles types de la Commission européenne.</li><li><strong>Les liens vers Discord et Instagram</strong> ouvrent ces services, qui appliquent leurs propres règles. Rien ne leur est transmis avant votre clic.</li><li><strong>Le bouton « Copier »</strong> place l'adresse e-mail dans votre presse-papiers, sur votre appareil : rien n'est envoyé.</li></ul>
+<h2 id="enfants">Enfants</h2>
+<p>Sonaptic ne collecte aucune donnée, y compris celles des enfants. L'app ne contient pas de publicité, et tout achat passe par Apple : un mineur ne peut pas acheter si « Demander l'achat » est activé dans le partage familial.</p>
+<h2 id="securite">Sécurité</h2>
+<p>Vos données restent dans l'espace de Sonaptic sur l'iPhone, protégé par le chiffrement d'iOS et le code de votre appareil. Les conversations gardées sont illisibles tant que l'iPhone est verrouillé. Vous pouvez protéger Souvenirs par Face ID, et Sonaptic masque son écran dans le sélecteur d'apps. Les liens ouverts depuis une autre app ou un site demandent votre accord avant tout téléchargement. Pour signaler un problème de sécurité : <a href="mailto:contact+securite@sonaptic.fr">contact+securite@sonaptic.fr</a>. Les échanges avec les services en ligne passent par des connexions chiffrées (HTTPS) quand le service le permet ; certains flux de radio ne le permettent pas.</p>
+<h2 id="vos-droits">Vos droits</h2>
+<p>Vous avez le droit d'accéder à vos données, de les rectifier, de les effacer, de vous opposer à leur traitement ou d'en limiter l'usage, et de les récupérer.</p>
+<ul><li><strong>Pour ce qui est sur votre iPhone</strong>, vous exercez ces droits vous-même : tout se consulte, se modifie et se supprime dans l'app.</li><li><strong>Pour vos messages</strong>, écrivez à <a href="mailto:contact+legal@sonaptic.fr">contact+legal@sonaptic.fr</a>. Nous répondons sous un mois.</li></ul>
+<p>Sonaptic ne prend aucune décision automatisée vous concernant et ne fait aucun profilage.</p>
+<p>Si vous estimez que vos droits ne sont pas respectés, vous pouvez saisir la CNIL (cnil.fr, 3 place de Fontenoy, 75007 Paris).</p>
+<h2 id="modifications">Modifications</h2>
+<p>Cette politique peut évoluer avec l'app. La date en haut du texte indique la dernière mise à jour ; un changement important est signalé dans l'app.</p>
+<h2 id="textes-de-reference">Textes de référence</h2>
+<ul><li>Règlement général sur la protection des données (RGPD), articles 2, 4, 5, 6, 9, 12 à 22, 25 et 77.</li><li>Décision 2000/518/CE de la Commission européenne (protection adéquate des données en Suisse).</li><li>Décision d'exécution (UE) 2023/1795 de la Commission européenne (cadre de protection des données UE–États-Unis).</li><li>Loi « Informatique et Libertés » n° 78-17 du 6 janvier 1978, article 82 (traceurs).</li><li>Recommandations de la CNIL sur les applications mobiles (2024, mises à jour en 2025).</li><li>Code pénal, article 226-1 (enregistrement de paroles privées).</li><li>Règles de l'App Store, article 5.1 (confidentialité) ; Apple, « TestFlight et confidentialité ».</li></ul>
+</main>
+<footer class="pied">
+  <div class="wrap">
+    <nav aria-label="Informations"><a href="../">Accueil</a><a href="../aide/">Aide</a><a href="../confidentialite/" aria-current="page">Confidentialité</a><a href="../conditions/">Conditions d&#x27;utilisation et de vente</a><a href="../mentions-legales/">Mentions légales</a><a href="../licences/">Licences</a></nav>
+    <p>Contact : <a href="mailto:contact@sonaptic.fr">contact@sonaptic.fr</a> · Sonaptic est un outil de communication et d'accessibilité, pas un dispositif médical. © 2026 Robin COURTE (EI) · Sonaptic</p>
+  </div>
+</footer>
+</body>
+</html>
