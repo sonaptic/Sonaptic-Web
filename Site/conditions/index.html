@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>Conditions d&#x27;utilisation et de vente · Sonaptic</title>
+<meta name="description" content="Conditions d&#x27;utilisation de l&#x27;app Sonaptic et de vente de Sonaptic+.">
+<meta name="theme-color" content="#FFC857">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="stylesheet" href="../fonts/polices.css">
+<style>
+:root {
+  --lampe: #FFC857; --braise: #FF7A45; --nuit: #17161F; --jour: #F4F3F6; --brume: #A9A6B8; --encre2: #3B3947; --trait: #E3E1E9;
+  --f-titre: 'Barlow Semi Condensed', 'Arial Narrow', system-ui, sans-serif;
+  --f-texte: 'Atkinson Hyperlegible Next', system-ui, -apple-system, sans-serif;
+  --f-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--jour); color: var(--nuit); font: 18px/1.6 var(--f-texte); }
+.wrap { max-width: 860px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { text-decoration-color: var(--braise); }
+a:focus-visible { outline: 3px solid var(--nuit); outline-offset: 3px; border-radius: 6px; }
+.evitement { position: absolute; z-index: 10; left: 16px; top: 12px; padding: 10px 16px; border-radius: 12px; background: var(--nuit); color: var(--jour); font-weight: 700; transform: translateY(-200%); }
+.evitement:focus { transform: none; }
+.barre { background: var(--lampe); padding-top: env(safe-area-inset-top, 0px); }
+.barre .wrap { max-width: 1240px; min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+.brand svg.mot { width: 112px; height: 28px; }
+.retour { flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 22px; background: var(--nuit); color: var(--jour); font-weight: 800; font-size: 15px; text-decoration: none; }
+.retour:focus-visible { outline-color: var(--nuit); }
+.doc { padding-block: 36px 72px; }
+.fil { font-size: 14px; color: var(--encre2); margin: 0 0 14px; }
+h1 { font: 700 clamp(40px, 7vw, 64px)/0.95 var(--f-titre); margin: 0 0 14px; text-wrap: balance; }
+.maj { color: var(--encre2); font-size: 15px; margin: 0 0 28px; }
+h2 { font: 700 clamp(26px, 3.4vw, 34px)/1.1 var(--f-titre); margin: 48px 0 14px; scroll-margin-top: 16px; text-wrap: balance; }
+h2::before { content: ""; display: block; width: 44px; height: 6px; border-radius: 3px; background: var(--lampe); margin-bottom: 12px; }
+h3 { font: 700 23px/1.2 var(--f-titre); margin: 30px 0 10px; }
+p { margin: 0 0 14px; }
+ul, ol { margin: 0 0 16px; padding-left: 26px; }
+li { margin-bottom: 8px; }
+li > ul { margin-top: 8px; }
+li > p { margin: 10px 0 0; }
+strong { font-weight: 800; }
+code { font: .88em var(--f-mono); background: #fff; padding: 1px 6px; border-radius: 6px; box-shadow: inset 0 0 0 1px var(--trait); }
+.encadre { background: #fff; border-left: 6px solid var(--lampe); border-radius: 0 18px 18px 0; padding: 18px 22px 6px; margin: 20px 0 24px; }
+.encadre .titre { font-weight: 800; }
+.sommaire { background: #fff; border-radius: 18px; padding: 18px 22px 10px; margin: 0 0 8px; box-shadow: inset 0 0 0 2px var(--trait); }
+.sommaire p { font: 800 13px/1 var(--f-texte); letter-spacing: .08em; text-transform: uppercase; margin: 0 0 12px; }
+.sommaire ol { margin: 0; columns: 2 280px; column-gap: 32px; }
+.sommaire li { break-inside: avoid; font-size: 16px; }
+pre.licence { white-space: pre-wrap; overflow-wrap: anywhere; font: 13px/1.5 var(--f-mono); background: #fff; padding: 16px 18px; border-radius: 14px; box-shadow: inset 0 0 0 2px var(--trait); margin: 0 0 20px; }
+hr { border: 0; border-top: 2px solid var(--trait); margin: 40px 0; }
+.pied { background: var(--nuit); color: var(--jour); padding-bottom: env(safe-area-inset-bottom, 0px); }
+.pied .wrap { max-width: 1240px; padding-block: 36px; display: grid; gap: 14px; font-size: 15px; }
+.pied nav { display: flex; flex-wrap: wrap; gap: 0 4px; margin-left: -8px; }
+.pied nav a { padding: 8px; min-height: 44px; display: inline-flex; align-items: center; }
+.pied nav a[aria-current="page"] { color: var(--lampe); }
+.pied a:focus-visible { outline-color: var(--lampe); }
+.pied p { margin: 0; color: var(--brume); font-size: 14px; }
+.pied p a { color: var(--jour); }
+.introuvable { padding-block: 80px 120px; }
+.introuvable .bouton { display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 26px; background: var(--nuit); color: var(--jour); font-weight: 800; text-decoration: none; margin-top: 12px; }
+@media print {
+  .barre, .pied, .evitement, .sommaire { display: none; }
+  body { background: #fff; font-size: 11pt; }
+  a { text-decoration: none; }
+}
+</style>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <div class="wrap">
+    <a class="brand" href="../" aria-label="Sonaptic, accueil"><svg width="36" height="36" viewBox="0 0 100 100" aria-hidden="true"><path d="M41.2 78.84 A34 34 0 1 0 22.15 65.5 Q19 79 15 85.6 Q13 89.2 17.2 88.6 Q28 87 41.2 78.84 Z" fill="#17161F"/><circle cx="28" cy="38" r="4.5" fill="#FFC857"/><path d="M42 38 H71 M28 55 H48 M61 55 H71" stroke="#FFC857" stroke-width="9" stroke-linecap="round" fill="none"/></svg><svg class="mot" viewBox="0 12 320 80" aria-hidden="true"><g fill="none" stroke="#17161F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M25.66 36.86 A10 8 0 1 0 18 50 A10 8 0 1 1 10.34 63.14"/><circle cx="61" cy="50" r="16"/><path d="M94 66 V34 M94 46 A12 12 0 0 1 118 46 V66"/><circle cx="151" cy="50" r="16"/><path d="M167 34 V66"/><circle cx="200" cy="50" r="16"/><path d="M184 34 V84"/><path d="M239 22 V58 A8 8 0 0 0 247 66 H251 M231 36 H251"/><path d="M268 34 V66"/><path d="M312.31 38.69 A16 16 0 1 0 312.31 61.31"/></g><circle cx="268" cy="21" r="5.5" fill="#FF7A45"/></svg></a>
+    <a class="retour" href="../">Retour à l'accueil</a>
+  </div>
+</header>
+<main id="contenu" class="wrap doc">
+<p class="fil"><a href="../">Accueil</a> › Conditions d&#x27;utilisation et de vente</p>
+<h1>Conditions d'utilisation et de vente</h1>
+<p class="maj"><em>Dernière mise à jour : 27 novembre 2026 (garantie légale, résiliation, rappel de renouvellement, codes testeurs).</em></p>
+<nav class="sommaire" aria-label="Sommaire"><p>Sommaire</p><ol><li><a href="#1-qui-edite-sonaptic">1. Qui édite Sonaptic</a></li><li><a href="#2-acceptation">2. Acceptation</a></li><li><a href="#3-ce-que-fait-sonaptic">3. Ce que fait Sonaptic</a></li><li><a href="#4-ce-que-sonaptic-n-est-pas">4. Ce que Sonaptic n'est pas</a></li><li><a href="#5-utiliser-sonaptic-de-facon-responsable">5. Utiliser Sonaptic de façon responsable</a></li><li><a href="#6-contenus-de-tiers">6. Contenus de tiers</a></li><li><a href="#7-gratuit-et-sonaptic">7. Gratuit et Sonaptic+</a></li><li><a href="#8-garanties">8. Garanties</a></li><li><a href="#9-responsabilite">9. Responsabilité</a></li><li><a href="#10-propriete-intellectuelle">10. Propriété intellectuelle</a></li><li><a href="#11-evolution-du-service-et-des-conditions">11. Évolution du service et des conditions</a></li><li><a href="#12-litiges">12. Litiges</a></li><li><a href="#textes-de-reference">Textes de référence</a></li></ol></nav>
+<p>Ces conditions encadrent l'utilisation de l'app Sonaptic et la vente de Sonaptic+ (conditions générales d'utilisation et de vente). Les mentions légales (qui édite l'app) sont dans Réglages › À propos › Mentions légales.</p>
+<h2 id="1-qui-edite-sonaptic">1. Qui édite Sonaptic</h2>
+<p>Sonaptic est édité par Robin COURTE, entrepreneur individuel (EI, micro-entreprise), communiqué sur demande à <a href="mailto:contact@sonaptic.fr">contact@sonaptic.fr</a> (bêta), SIREN 133 155 200. Contact : <a href="mailto:contact@sonaptic.fr">contact@sonaptic.fr</a>. Questions juridiques et données personnelles : <a href="mailto:contact+legal@sonaptic.fr">contact+legal@sonaptic.fr</a>.</p>
+<h2 id="2-acceptation">2. Acceptation</h2>
+<p>Utiliser Sonaptic vaut acceptation de ces conditions, de la politique de confidentialité, et du <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">contrat de licence standard d'Apple (EULA)</a>, qui s'applique à toute app téléchargée sur l'App Store. En cas de contradiction, les dispositions de ces conditions propres à Sonaptic priment, dans la limite permise par ce contrat.</p>
+<h2 id="3-ce-que-fait-sonaptic">3. Ce que fait Sonaptic</h2>
+<p>Sonaptic transforme le son en vibrations et en texte, pour rendre les conversations, la musique, les vidéos et les sons du quotidien plus accessibles :</p>
+<ul><li>sous-titres en direct et carte des voix ;</li><li>alertes pour certains sons et pour votre prénom ;</li><li>souvenirs : contenus que vous importez ou enregistrez ;</li><li>musique, radios, Face à face.</li></ul>
+<p>Tout est produit automatiquement, sur votre iPhone.</p>
+<p><strong>Compatibilité</strong> : iPhone sous iOS 27 ou plus récent. Certaines fonctions dépendent du modèle d'iPhone et de ses réglages : les résumés par Apple Intelligence (iPhone compatibles seulement), la direction des voix (selon les micros de l'iPhone), les vibrations (moteur de vibrations de l'iPhone). L'app indique quand une fonction n'est pas disponible.</p>
+<h2 id="4-ce-que-sonaptic-n-est-pas">4. Ce que Sonaptic n'est pas</h2>
+<p><strong>Sonaptic n'est pas un dispositif médical.</strong> Il ne mesure pas l'audition, ne diagnostique rien, ne traite rien, ne remplace ni une aide auditive, ni un implant, ni un professionnel de santé.</p>
+<p><strong>Sonaptic n'est pas un système de sécurité.</strong> Les alertes de sons (sonnette, alarme, sirène, verre brisé, bébé qui pleure) et de prénom sont une aide, sans garantie : un son peut ne pas être reconnu, ou être reconnu à tort. Elles ne remplacent ni un détecteur de fumée, ni une alarme, ni un dispositif d'alerte adapté (flash lumineux, vibreur d'oreiller), ni la surveillance d'un enfant.</p>
+<p><strong>Les textes peuvent contenir des erreurs.</strong> Sous-titres, traductions, résumés, attribution des paroles aux voix et direction des voix sont calculés automatiquement. Pour une information importante (médicale, juridique, administrative, de sécurité), vérifiez-la auprès de la personne ou demandez un interprète ou une transcription professionnelle.</p>
+<h2 id="5-utiliser-sonaptic-de-facon-responsable">5. Utiliser Sonaptic de façon responsable</h2>
+<ul><li><strong>Prévenez les personnes</strong> dont les paroles s'affichent sur votre écran.</li><li><strong>Demandez leur accord avant d'enregistrer</strong> (« Enregistrer » dans Souvenirs) : enregistrer les paroles d'une personne dans un cadre privé sans son consentement est puni par la loi (article 226-1 du Code pénal). Certains lieux (tribunal, salle de spectacle, examen) l'interdisent aussi.</li><li><strong>Vos contenus restent les vôtres.</strong> Vous êtes responsable d'avoir le droit d'utiliser et de partager les contenus que vous importez, et les vidéos sous-titrées que vous exportez.</li><li><strong>Au volant</strong>, ne lisez pas les sous-titres : la conduite passe avant.</li></ul>
+<h2 id="6-contenus-de-tiers">6. Contenus de tiers</h2>
+<p>Les radios sont diffusées par les stations elles-mêmes, les morceaux d'artistes indépendants par Audius, les extraits et épisodes par Apple, les vidéos par le lecteur officiel de YouTube (soumis aux <a href="https://www.youtube.com/t/terms" rel="noopener">conditions de YouTube</a>). Sonaptic n'en est pas l'éditeur, ne les modifie pas et ne garantit ni leur disponibilité ni leur contenu. Pour signaler un contenu illicite, adressez-vous au service qui le diffuse, ou écrivez-nous.</p>
+<h2 id="7-gratuit-et-sonaptic">7. Gratuit et Sonaptic+</h2>
+<p><strong>Gratuit, sans limite et sans achat</strong> :</p>
+<ul><li>sous-titres en direct, carte des voix ;</li><li>sons importants, alerte prénom, notifications ;</li><li>Face à face, traduction ;</li><li>écran verrouillé, raccourcis.</li></ul>
+<p>Certaines fonctions sont gratuites dans une limite indiquée dans l'app (nombre de souvenirs, durée ressentie, résumés par jour…). <strong>Rien de ce que vous avez enregistré n'est supprimé</strong> quand une limite est atteinte.</p>
+<p><strong>Sonaptic+</strong> ajoute des fonctions décrites dans l'app avant l'achat (Réglages › Sonaptic+).</p>
+<ul><li><strong>Offres</strong> :<ul><li><strong>pour soi</strong> : abonnement mensuel ou annuel, ou achat unique « Sonaptic+ à vie », sans abonnement ni renouvellement ;</li><li><strong>pour la famille</strong> : abonnement « Famille », mensuel ou annuel.</li></ul><p>Le prix est affiché dans l'app avant l'achat, toutes taxes comprises, dans votre devise.</p></li><li><strong>Avant d'acheter</strong> : l'écran Sonaptic+ affiche le prix, la durée, le renouvellement automatique et un lien vers ces conditions. En continuant, vous les acceptez.</li><li><strong>Vendeur</strong> : les achats sont conclus et payés auprès d'Apple, sur votre compte Apple, selon les <a href="https://www.apple.com/fr/legal/internet-services/itunes/fr/terms.html" rel="noopener">conditions des services multimédias d'Apple</a>.</li><li><strong>Essai gratuit</strong> : lorsqu'il est proposé, l'essai dure la période indiquée. À son terme, l'abonnement devient payant, sauf si vous le résiliez au moins 24 heures avant la fin de l'essai. Un seul essai par compte.</li><li><strong>Renouvellement automatique</strong> : l'abonnement se renouvelle pour la même durée et au prix en vigueur, sauf résiliation au moins 24 heures avant la fin de la période en cours. Apple vous prévient avant toute hausse de prix.</li><li><strong>Rappel avant le renouvellement annuel</strong> : environ un mois avant, Sonaptic vous rappelle la date du renouvellement et la date limite pour l'arrêter, par une notification (si vous les avez autorisées). Ces dates sont aussi encadrées dans Réglages › Sonaptic+ › Mon abonnement.</li><li><strong>Résiliation</strong> : à tout moment, en quelques gestes, avec le bouton « Résilier mon abonnement » de Réglages › Sonaptic+ › Mon abonnement, ou dans les Réglages de l'iPhone (votre nom › Abonnements). Elle prend effet à la fin de la période déjà payée.</li><li><strong>Droit de rétractation et remboursements</strong> : ils sont traités par Apple, selon ses conditions. Dans l'Union européenne, Apple permet d'annuler un achat dans les 14 jours, sur reportaproblem.apple.com. Une demande peut aussi être faite depuis Réglages › Sonaptic+ › Mon abonnement.</li><li><strong>Partage familial</strong> : seules les formules Famille se partagent, avec jusqu'à 5 autres membres de votre partage familial Apple. Les formules individuelles et l'achat à vie sont personnels. Passer d'une formule individuelle à une formule Famille est immédiat ; Apple déduit le temps déjà payé.</li><li><strong>Codes Apple</strong> : un code offert (code d'offre ou carte cadeau) est validé par Apple, ne sert qu'une fois et ne peut pas être échangé contre de l'argent.</li><li><strong>Codes testeurs (bêta)</strong> : pendant la bêta TestFlight seulement, un code personnel donné par l'éditeur offre Sonaptic+ à ses testeurs. Il se vérifie sur l'iPhone, sans rien envoyer. Il ne fonctionne pas dans la version publiée sur l'App Store, n'a aucune valeur marchande, ne se revend pas, et peut être retiré s'il est partagé ou à la fin de la bêta.</li><li><strong>Si Sonaptic s'arrête</strong> : pour un abonnement, aucun nouveau renouvellement ne sera facturé. Les fonctions Sonaptic+ déjà installées continuent de fonctionner sur votre iPhone, puisque tout tourne localement.</li></ul>
+<h2 id="8-garanties">8. Garanties</h2>
+<aside class="encadre"><p class="titre">Garantie légale de conformité des contenus et services numériques</p><p>Code de la consommation, articles L224-25-12 et suivants.</p><ul><li>Sonaptic doit être conforme au contrat et à sa description avant l'achat, et fonctionner comme annoncé.</li><li><strong>Abonnement</strong> : la garantie s'applique pendant toute la durée de l'abonnement. <strong>Achat à vie</strong> : elle couvre les défauts qui apparaissent dans les deux ans suivant l'achat.</li><li>Les mises à jour nécessaires au maintien de la conformité sont fournies pendant l'abonnement et, pour l'achat à vie, pendant la durée à laquelle vous pouvez raisonnablement vous attendre.</li><li>En cas de défaut, vous avez droit à la mise en conformité, sans frais, dans un délai raisonnable et sans inconvénient majeur pour vous.</li><li>Si la mise en conformité est impossible, refusée, trop tardive ou sans effet, ou si le défaut est grave, vous avez droit à une réduction du prix ou à l'annulation du contrat, avec remboursement.</li><li>Ces droits sont gratuits et ne dépendent d'aucune garantie commerciale. Ils s'ajoutent au droit d'annulation sous 14 jours proposé par Apple.</li></ul><p>Pour faire valoir la garantie, écrivez à <a href="mailto:contact@sonaptic.fr">contact@sonaptic.fr</a>.</p></aside>
+<p>En dehors de ces garanties légales, l'app est fournie telle qu'elle est, et les résultats automatiques peuvent contenir des erreurs (article 4).</p>
+<h2 id="9-responsabilite">9. Responsabilité</h2>
+<p>L'éditeur met tout en œuvre pour que Sonaptic fonctionne bien, mais ne peut être tenu responsable :</p>
+<ul><li>d'une erreur de transcription, de traduction, de résumé, de séparation ou de direction des voix ;</li><li>d'un son non reconnu ;</li><li>de l'indisponibilité d'un contenu ou d'un service de tiers ;</li><li>d'une utilisation contraire à ces conditions.</li></ul>
+<p>Rien dans ces conditions ne limite la responsabilité de l'éditeur en cas de faute lourde ou intentionnelle, de dommage corporel, ou au-delà de ce que la loi permet envers un consommateur.</p>
+<h2 id="10-propriete-intellectuelle">10. Propriété intellectuelle</h2>
+<p>L'app, son code source, son nom, son logo, la mascotte Luce, ses textes et son design appartiennent à l'éditeur. Tous droits réservés : aucune partie de Sonaptic ne peut être copiée, modifiée, adaptée ou republiée sans son accord écrit. Vous recevez seulement le droit d'utiliser l'app pour votre usage personnel, dans le cadre de ces conditions et du contrat de licence d'Apple.</p>
+<p>Les composants tiers suivent leurs propres licences (Réglages › À propos › Licences).</p>
+<h2 id="11-evolution-du-service-et-des-conditions">11. Évolution du service et des conditions</h2>
+<p>Sonaptic évolue : des fonctions peuvent être ajoutées, modifiées ou retirées. Ces conditions peuvent aussi changer. La date en haut du texte indique la dernière mise à jour ; un changement important est signalé dans l'app avant de s'appliquer. Une modification ne réduit jamais ce que vous avez déjà payé pour la période en cours.</p>
+<h2 id="12-litiges">12. Litiges</h2>
+<p>En cas de difficulté, écrivez d'abord à <a href="mailto:contact@sonaptic.fr">contact@sonaptic.fr</a> : nous cherchons une solution amiable.</p>
+<p>À défaut d'accord, vous pouvez recourir gratuitement au médiateur de la consommation : désigné avant la sortie publique (pendant la bêta, aucun achat n'est réel). Vous pouvez aussi saisir le tribunal compétent.</p>
+<p>Ces conditions sont soumises au droit français. Si vous êtes consommateur dans un autre pays de l'Union européenne, vous gardez la protection des règles impératives de votre pays.</p>
+<h2 id="textes-de-reference">Textes de référence</h2>
+<ul><li>Code de la consommation :<ul><li>articles L111-1 et suivants (information) ;</li><li>L215-1 (reconduction des contrats) et L215-1-1 (résiliation par voie électronique) ;</li><li>L221-28 (rétractation pour un contenu numérique) ;</li><li>L224-25-1 à L224-25-31 (contenus et services numériques, garantie légale de conformité) ;</li><li>L612-1 (médiation).</li></ul></li><li>Code de la propriété intellectuelle, articles L111-1, L122-4 et L335-2 (droit d'auteur, logiciels).</li><li>Code pénal, article 226-1.</li><li>Règlement (UE) 2017/745 relatif aux dispositifs médicaux, article 2.</li><li>Règles de l'App Store, article 3.1.2 (abonnements).</li></ul>
+</main>
+<footer class="pied">
+  <div class="wrap">
+    <nav aria-label="Informations"><a href="../">Accueil</a><a href="../aide/">Aide</a><a href="../confidentialite/">Confidentialité</a><a href="../conditions/" aria-current="page">Conditions d&#x27;utilisation et de vente</a><a href="../mentions-legales/">Mentions légales</a><a href="../licences/">Licences</a></nav>
+    <p>Contact : <a href="mailto:contact@sonaptic.fr">contact@sonaptic.fr</a> · Sonaptic est un outil de communication et d'accessibilité, pas un dispositif médical. © 2026 Robin COURTE (EI) · Sonaptic</p>
+  </div>
+</footer>
+</body>
+</html>

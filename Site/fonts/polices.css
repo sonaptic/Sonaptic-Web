@@ -1,0 +1,5 @@
+/* Les polices de Sonaptic, servies par le site lui-même : aucune requête vers un autre
+   site (pas de Google Fonts). Licence : SIL Open Font License 1.1, voir OFL.txt. */
+@font-face { font-family: 'Atkinson Hyperlegible Next'; src: url('AtkinsonHyperlegibleNext-Variable.ttf') format('truetype'); font-weight: 200 800; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Barlow Semi Condensed'; src: url('BarlowSemiCondensed-SemiBold.ttf') format('truetype'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Barlow Semi Condensed'; src: url('BarlowSemiCondensed-Bold.ttf') format('truetype'); font-weight: 700 900; font-style: normal; font-display: swap; }
