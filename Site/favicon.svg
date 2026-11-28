@@ -1,2 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><linearGradient id="lampe" x1="0" y1="12" x2="0" y2="88" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFD27A"/><stop offset="1" stop-color="#FFAE4A"/></linearGradient></defs><path d="M41.2 78.84 A34 34 0 1 0 22.15 65.5 Q19 79 15 85.6 Q13 89.2 17.2 88.6 Q28 87 41.2 78.84 Z" fill="url(#lampe)"/><circle cx="30" cy="46" r="6.5" fill="#17161F"/><path d="M46 46 H70" fill="none" stroke="#17161F" stroke-width="13" stroke-linecap="round"/></svg>
